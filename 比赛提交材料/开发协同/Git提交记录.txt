@@ -1,0 +1,60 @@
+源码截至 91d1df7。以下记录省略作者邮箱。
+
+91d1df7 2026-12-04 增加学校邮箱验证、道路绕行比较和语音验收入口
+6ba2eb7 2026-12-01 重剪演示视频，按标题、导览与新版操作编排
+17cea96 2026-12-01 同步十二月版技术文档、操作截图、使用说明及演示视频
+525c5ce 2026-12-01 整合手工改版的闲置集市、同校拼车与小同助手
+8ebc82e 2026-11-26 chore: synchronize final competition package and tests
+e0a7c33 2026-11-24 Refresh competition documents and recordings for simplified Copilot
+45289b0 2026-11-24 Adapt history race regression to collapsed conversation list
+69dfbf6 2026-11-24 Simplify Copilot conversation and verify responsive task flows
+9fa163e 2026-11-24 docs: expand AI workflow and verification details
+368daa6 2026-11-24 docs: add interface comparisons and explain Copilot interaction
+4a17642 2026-11-24 docs: clarify AI application scenarios and polish Chinese prose
+c72e7d8 2026-11-19 docs: expand architecture and standardize technical paper
+e6840c5 2026-11-19 docs: refine abstract and expand technical references
+6d3d305 2026-11-19 补齐参赛截图与复现材料并归档新版完整交付包
+0161e9f 2026-11-19 更新新版演示材料并适配同校业务浏览器回归
+aaab632 2026-11-19 fix: support Java version checks and UTF-8 in Windows PowerShell upgrade
+a57f38e 2026-11-19 merge: retain remote release history with current campus implementation
+a3c221a 2026-11-19 docs: refresh competition paper for current campus platform
+aeb5c06 2026-11-19 feat: add campus verification, voice copilot and interactive map
+985e952 2026-11-18 release: 对齐省赛正式提交包的源码与配套说明
+83a8756 2026-11-18 fix: 保留最新行程查询结果并修复重复确认与再次预约，补充页面交互回归
+5a46606 2026-11-18 chore: ignore local scratch/experiment folders
+bccfc0c 2026-11-18 feat: polish frontend visual design and add core-flow animation
+eb024fa 2026-11-16 docs: update Xiaoxiao narration and final submission status
+15cb0f9 2026-11-16 docs: publish verified Pages URL and clarify delivery status
+8ba5382 2026-11-16 docs: add live AI evidence and clarify verification scope
+03684cb 2026-11-16 fix: isolate static demo and clarify sample evidence
+2ee0d64 2026-11-16 feat: add static review demo and illustrated user guide
+fe8ca00 2026-11-16 feat: expose candidate field evidence and query provenance
+dd07dd1 2026-11-16 docs: add online demo showcase and usage guide
+98a55e8 2026-11-16 feat: surface traceable matching evidence for AI candidates
+ca16ab5 2026-11-16 docs: correct frontend Vitest count to 33 (verified 2026-11-16)
+e54783b 2026-11-16 docs: refresh Word guide and submission evidence
+1239c2b 2026-11-16 refactor: simplify campus workflows and standardize code style
+f08a8d1 2026-11-15 docs: record verified Compose recovery and submission gaps
+d982eb5 2026-11-15 fix: wait for authenticated MySQL TCP readiness in Compose
+d8f91e3 2026-11-08 docs: verify original evidence and record UI replay and Docker recovery limits
+0428e9f 2026-11-08 fix: stabilize Docker dependency resolution and build memory
+e576938 2026-11-08 test: stabilize rate-limit verification with a controllable clock
+31d0de5 2026-11-08 docs: distinguish historical reports from final validation results
+5942213 2026-11-08 docs: verify prompt chains and record isolated reproduction and submission gaps
+a376198 2026-11-08 fix: guard migration schema and support Windows PowerShell smoke checks
+2ecd57c 2026-11-08 docs: reconcile submission requirements and robot test evidence
+1f81e26 2026-11-08 docs: update robot regression evidence and submission materials
+d087a9a 2026-11-08 fix(ai): preserve failed task input and verify simulated-user workflows
+13ce76a 2026-11-08 docs: finalize live AI recording evidence and public submission guide
+f35680f 2026-11-08 fix(frontend): show a placeholder for invalid prices with regression coverage
+6ed6f00 2026-11-08 docs: export redacted visible project conversations with iteration index
+4b24df7 2026-11-08 docs: distinguish final archive verification from prior build results
+2ff8fcf 2026-11-08 docs: add reproducible submission guide and authentic AI collaboration evidence
+cd41d9e 2026-11-08 fix(setup): make Windows launchers portable and harden local configuration
+ea61d38 2026-11-08 fix(frontend): prevent stale task responses and streamline typed UI builds
+8752bbc 2026-11-08 fix(backend): configure model proxy and strengthen cache assertions
+a2d41c0 2026-11-06 docs: simplify IDEA backend setup and local run configuration
+dffa490 2026-11-06 docs: add V2 validation and isolated deployment guide
+9cd1b05 2026-11-06 feat: build typed campus workflows and recoverable task UI
+b9c94ef 2026-11-06 feat: add authenticated transactions and persistent AI task workflow
+dbaff92 2026-11-06 chore: record existing V1 baseline before V2 implementation

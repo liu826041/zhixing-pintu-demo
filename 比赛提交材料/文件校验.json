@@ -1,0 +1,106 @@
+{
+  "README.md": {
+    "size": 1371,
+    "sha256": "31edb26e4fec691a203e252010d6e0e4fa43c28c28791660279d403e8e51a7e6"
+  },
+  "作品介绍/同校生活_系统设计与实现.docx": {
+    "size": 3005175,
+    "sha256": "27e83486c89ef26c1168ba0db75e5dae56d84137244321faaa87c5cd4dd67535"
+  },
+  "作品介绍/同校生活_系统设计与实现.pdf": {
+    "size": 2103806,
+    "sha256": "5d7d179606161c8b0f27bf2ecf7ab093fbc7e750e508af8238c3087f1457471f"
+  },
+  "使用说明/同校生活_使用说明.pptx": {
+    "size": 908497,
+    "sha256": "f2a9c7f614d8a7395a52cc5c8ab0b3c58600d702c064c5cf5dcca2307742d2a1"
+  },
+  "同校生活_源码.zip": {
+    "size": 2797107,
+    "sha256": "c9de79f133ce12a04cfb5c1c0ab2dbcb10145a40efb36b0f6c852519d66ffe2c"
+  },
+  "开发协同/attachments/原始附件_开发环境与阶段计划.jpg": {
+    "size": 638224,
+    "sha256": "79be5dc5377255400ed3282ec726b79ee0ae12e6069bbd42f0b17e9ce47b70ff"
+  },
+  "开发协同/Git提交记录.txt": {
+    "size": 4957,
+    "sha256": "bbf9bf1d0d1299204a59d547f1e9edc890925093a42fef1a9bf8903f1befdff2"
+  },
+  "开发协同/prompt-chains/01_闲置发布搜索与订单闭环.md": {
+    "size": 40582,
+    "sha256": "11805416c4839da45f86cdb1fe89ad02c60ed59138f39cfb1cc14c79cc52e1ce"
+  },
+  "开发协同/prompt-chains/02_拼车并发幂等与状态反馈.md": {
+    "size": 46284,
+    "sha256": "0287c4c27df8e2c44fd453b4ae62b46aa62cf259b9a9f358a518648afbf8c38b"
+  },
+  "开发协同/prompt-chains/03_AI草稿确认与失败恢复.md": {
+    "size": 51802,
+    "sha256": "59189660b601671cad0a7dbeabbbc9314f7bef691149f2d73c1a91a8f6d5af46"
+  },
+  "开发协同/README.md": {
+    "size": 488,
+    "sha256": "d3404c6cfeb080f0d6fe9cc93639ebaab309b7cc53c66d523b83a79a9d86d492"
+  },
+  "操作截图/01_闲置集市.png": {
+    "size": 196875,
+    "sha256": "cb7c7233a0ff2db6770f6ba33729194feaafd277689b7f3c2554e74dc6d0986f"
+  },
+  "操作截图/02_拼车同行与地图.png": {
+    "size": 50003,
+    "sha256": "8531360b6ecd7387cb67513940668c6b1678ec8cbcddfa3be2d760d90cdd03c9"
+  },
+  "操作截图/03_个人中心与学校认证.png": {
+    "size": 80185,
+    "sha256": "a8cf9eebbd8a3de3908e1cf5fd0949084c895037f20a0918c8733cc5ab03248c"
+  },
+  "操作截图/04_Copilot发布确认.png": {
+    "size": 142968,
+    "sha256": "6051635d31ec8bd2ef2a8f4565c6b9b04f6838c06c15d4bc9f30f69d29d68fd0"
+  },
+  "操作截图/05_候选与字段依据.png": {
+    "size": 320618,
+    "sha256": "1e8d198e27d7d28f04ff6aeba6ff05f1c08c797217a6d285080c869d445ce01c"
+  },
+  "操作截图/06_启动顺序与命令.png": {
+    "size": 184326,
+    "sha256": "f2578df4a26a6302b171e400015c5908939e2586ed9c51c9da9ee21e86f6a520"
+  },
+  "操作截图/07_启动成功页面.png": {
+    "size": 196875,
+    "sha256": "cb7c7233a0ff2db6770f6ba33729194feaafd277689b7f3c2554e74dc6d0986f"
+  },
+  "操作截图/08_发布闲置抽屉.png": {
+    "size": 43208,
+    "sha256": "dce35070bc907f4527e8d32e2a46ac2e4e8e2ffe98c0e0df00053bb5843c4b17"
+  },
+  "操作截图/09_手机端闲置与拼车.png": {
+    "size": 422291,
+    "sha256": "e16f7b8373540ae2021d595ade586355fcb0512c003695533b342962ec29b861"
+  },
+  "操作截图/10_道路与绕行比较.png": {
+    "size": 468601,
+    "sha256": "4672cf1533345500ff088074503efd08517d4910d6be67468247c2821106fd64"
+  },
+  "操作截图/11_语音检测与文字回退.png": {
+    "size": 58687,
+    "sha256": "a302b822dbe21539f3aaff9ea9bd3e8a9952572f95580d9603312cff22bfe26d"
+  },
+  "操作截图/README.md": {
+    "size": 334,
+    "sha256": "407b54608d15a1cdc547ef036d0e29e5ddbf6396c2d84dc36041b95b23edb137"
+  },
+  "离线网页/index.html": {
+    "size": 3409,
+    "sha256": "5a5efad435c435eb356e336ca3e6af9f18fe0e0e659dc1807c1bb9e04ba07f48"
+  },
+  "视频/同校生活_核心演示_晓晓_1080p.mp4": {
+    "size": 17938286,
+    "sha256": "78181bc57a360406d0fad693e54bf023657069adc48418c5e7ec6c82091bbbf1"
+  },
+  "运行验证.md": {
+    "size": 1366,
+    "sha256": "b3fa3f439d787afd6eeea9470a35d24c98ebc33ff1d4e93f087f2233fb5768e0"
+  }
+}
